@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Generated output & client data files
+boqkhachhang.xlsx
+Form BOQ chi tiết . SEN mong muốn.xlsx
+Fastcons_BOQ_Ready.xlsx
+DanhMucHangHoa_*.xlsx
+DanhMucVatLieu_*.xlsx
+*.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
